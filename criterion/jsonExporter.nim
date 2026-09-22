@@ -1,5 +1,5 @@
-import json
-import streams
+import std/json
+import std/streams
 
 import exporter
 import statistics

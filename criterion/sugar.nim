@@ -1,8 +1,8 @@
-import macros except quote, stamp
-import sequtils
-import strutils
-import streams
-import typetraits
+import std/macros except quote, stamp
+import std/sequtils
+import std/strutils
+import std/streams
+import std/typetraits
 
 import impl
 import config
