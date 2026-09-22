@@ -35,7 +35,7 @@ elif defined(macosx):
   proc getMonotonicTime*(): float64 {.inline.} =
     return mach_absolute_time().float64 * scaleFactor
 elif defined(posix):
-  import posix
+  import std/posix
 
   proc getMonotonicTime*(): float64 {.inline.} =
     var spc: Timespec

@@ -1,10 +1,10 @@
-import strformat
-import terminal except styledWriteLine
-import sequtils
-import strutils
-import streams
-import macros
-from os import existsEnv
+import std/strformat
+import std/terminal except styledWriteLine
+import std/sequtils
+import std/strutils
+import std/streams
+import std/macros
+from std/os import existsEnv
 
 import exporter
 import statistics

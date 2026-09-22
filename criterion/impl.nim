@@ -1,7 +1,7 @@
-import math
-import random
-import algorithm
-import sequtils
+import std/math
+import std/random
+import std/algorithm
+import std/sequtils
 
 import exporter
 import config
